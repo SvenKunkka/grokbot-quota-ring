@@ -31,7 +31,7 @@ Without Keychain access you can write `~/.grokbot-quota/manual.json` yourself: `
 Test without network: `GROKBOT_QUOTA_FAKE=60 python3 quota.5m.py` (or `0`, `fail:40`).
 
 ## License
-MIT
+[MIT + NO CLAUDE](LICENSE)
 ![states](docs/preview.png)
 
 
